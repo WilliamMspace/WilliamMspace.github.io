@@ -1,6 +1,6 @@
 ---
 title: "GW250114 Parameter-Estimation Pipeline"
-excerpt: "Reproducing the GW250114 parameter estimation with bilby and dynesty, the first stage of a pipeline toward tests of general relativity for asymmetric mass ratio systems<br/><img src='/images/500x300.png'>"
+excerpt: "Reproducing the GW250114 parameter estimation with bilby and dynesty, the first stage of a pipeline toward tests of general relativity for asymmetric mass ratio systems<br/><img src='/images/images/chirp_frame_65.png'>"
 collection: portfolio
 date: 2026-12-01
 ---
