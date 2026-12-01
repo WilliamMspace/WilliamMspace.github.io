@@ -5,6 +5,8 @@ collection: portfolio
 date: 2026-12-01
 ---
 
+Asymmetric mass ratios create additional ringdown modes that vanish for equal masses, presenting more ways to test the Kerr metric of the remnant. 
+
 <video controls autoplay loop muted playsinline width="100%">
   <source src="/images/gw250114_chirp.gif" type="video/gif">
 </video>
