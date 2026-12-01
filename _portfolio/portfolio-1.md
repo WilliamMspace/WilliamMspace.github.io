@@ -5,4 +5,8 @@ collection: portfolio
 date: 2026-12-01
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+<video controls autoplay loop muted playsinline width="100%">
+  <source src="/images/gw250114_chirp.gif" type="video/gif">
+</video>
+
+*Animation of the IMRPhenomXAS model waveform for GW250114 (spins fixed to zero). The orbit is for illustrative purposes and is not a simulation, and the waveform is a model, not detector data.* 
