@@ -7,8 +7,6 @@ date: 2026-12-01
 
 Asymmetric mass ratios create additional ringdown modes that vanish for equal masses, presenting more ways to test the Kerr metric of the remnant. 
 
-<video controls autoplay loop muted playsinline width="100%">
-  <source src="/images/gw250114_chirp.gif" type="video/gif">
-</video>
+  <img src="/images/gw250114_chirp.gif" alt="Animation of the IMRPhenomXAS model waveform for GW250114" style="width:100%;">
 
 *Animation of the IMRPhenomXAS model waveform for GW250114 (spins fixed to zero). The orbit is for illustrative purposes and is not a simulation, and the waveform is a model, not detector data.* 
